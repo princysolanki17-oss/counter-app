@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(
+      135deg,
+      #667eea,
+      #764ba2
+    );
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 70px;
+    color: #764ba2;
+}
+
+
+.btns {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.btns .ant-btn {
+    border-radius: 10px;
+    height: 40px;
+    font-size: 15px;
+}
